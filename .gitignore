@@ -1,6 +1,5 @@
 node_modules/
 .env
 config/bot.config.json
-state/
 challenge_files/
 *.log
